@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prizemind</title>
+  <link rel="stylesheet" href="quiz.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <!-- Monetag Banner Placeholder -->
+  <!-- Example: <script>/* Monetag Banner Code */</script> -->
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>⚡ Prizemind</h1>
+      <div id="tg-name"></div>
+    </header>
+
+    <!-- Banner Ad -->
+    <div id="banner-slot"></div>
+
+    <!-- Lobby -->
+    <section id="lobby">
+      <p>Quiz খেলুন এবং পুরস্কার জিতুন!</p>
+      <button id="startBtn">Start Quiz</button>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="hidden">
+      <div>
+        <span id="q-idx">1/5</span>
+        <span id="q-timer">20s</span>
+      </div>
+      <h2 id="q-text"></h2>
+      <div id="choices"></div>
+      <button id="nextBtn" disabled>Next</button>
+    </section>
+
+    <!-- Result Section -->
+    <section id="result" class="hidden">
+      <h2>Result</h2>
+      <p id="resultText"></p>
+      <button id="playAgainBtn">Play Again</button>
+      <a id="rewardBtn" href="#" target="_blank">Claim Reward</a>
+      <!-- Monetag SmartLink Placeholder -->
+    </section>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

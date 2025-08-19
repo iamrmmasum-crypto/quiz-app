@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background:#0b1220; color:#e8ecf2; margin:0; }
+#app { max-width: 480px; margin:0 auto; padding:16px; }
+.hidden { display:none; }
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+#choices { display:grid; gap:10px; margin-top:12px; }
+button { padding:12px; border:none; border-radius:12px; background:#6aa5ff; color:#00112a; font-weight:700; cursor:pointer; font-size:16px; }
+button:disabled { opacity:0.5; cursor:not-allowed; }
+.choice { padding:12px; border-radius:12px; background:#0e1628; border:1px solid #22304a; cursor:pointer; font-size:15px; }
+.choice.correct { border-color:#30d158; background:rgba(48,209,88,.12); }
+.choice.wrong { border-color:#ff6b6b; background:rgba(255,107,107,.12); }
+#banner-slot { min-height:60px; margin:8px 0; }
